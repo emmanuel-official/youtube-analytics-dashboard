@@ -16,6 +16,8 @@ from database import (
 )
 from youtube_api import extract_video_id, fetch_video_details, YouTubeAPIError
 
+import utils.transport
+import utils.session
 st.set_page_config(
     page_title="YouTube Analytics Dashboard",
     page_icon="📊",
